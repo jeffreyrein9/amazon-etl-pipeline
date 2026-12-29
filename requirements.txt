@@ -18,7 +18,7 @@ pytest==8.3.5          # unit testing
 pytest-mock==3.14.0    # mocking Spark sessions in tests
 
 # ---------------------------------------------------------------
-# Future: dbt
+# dbt
 # ---------------------------------------------------------------
 dbt-core==1.9.0
 dbt-databricks==1.9.0
