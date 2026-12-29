@@ -69,9 +69,9 @@ amazon-etl-pipeline/
 │
 ├── notebooks/                 # Databricks notebooks for exploration
 │   └── violin_plot.py         # Matplotlib violin plot for order value distribution
-├── dbt/                       # dbt project (coming soon)
-├── docs/                      # Architecture diagrams and notes
-├── tests/                     # Unit tests
+├── dbt/                       # dbt project
+│   └── amazon_etl/
+│       └── models/marts/      # Fact, dimension and aggregate models
 │
 ├── .gitignore
 ├── requirements.txt
